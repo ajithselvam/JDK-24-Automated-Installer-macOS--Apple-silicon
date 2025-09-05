@@ -25,9 +25,36 @@ It downloads the latest JDK DMG package, mounts it, installs the package, and ve
    cd jdk24-macos-installer
 Make the script executable:
 
-chmod +x install-jdk24.sh
+chmod +x java-apple.sh
 
 
 Run the script:
 
 ./java-apple.sh
+
+
+
+⚙️ Script Workflow
+
+Download the latest JDK 24 DMG from Oracle.
+
+Mount the DMG at /Volumes/JDK24.
+
+Install the .pkg file using sudo installer.
+
+Unmount the DMG.
+
+Verify installation.
+
+🛠️ Requirements
+
+macOS (Intel or Apple Silicon with Rosetta for x64 builds).
+
+Internet connection.
+
+curl, hdiutil, and installer (pre-installed on macOS).
+
+📜 License
+
+This project is licensed under the MIT License.
+Feel free to modify and use it as needed.
